@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "STt6U6ENTrc=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\raoni\\source\\repos\\CashFlow\\tests\\CommonTestUtilities\\CommonTestUtilities.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\raoni\\.nuget\\packages\\bogus\\35.6.3\\bogus.35.6.3.nupkg.sha512"
+  ],
+  "logs": []
+}

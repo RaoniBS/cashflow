@@ -1,0 +1,487 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\raoni\\source\\repos\\CashFlow\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{118EB2A5-7AC0-40DA-BDFA-EABA40D70AB9}|src\\CashFlow.Application\\CashFlow.Application.csproj|c:\\users\\raoni\\source\\repos\\cashflow\\src\\cashflow.application\\usecases\\expenses\\getbyid\\getbyidexpenseusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{118EB2A5-7AC0-40DA-BDFA-EABA40D70AB9}|src\\CashFlow.Application\\CashFlow.Application.csproj|solutionrelative:src\\cashflow.application\\usecases\\expenses\\getbyid\\getbyidexpenseusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9821546-5C39-45B2-9FAF-DD34C7C41C4A}|src\\CashFlow.Communication\\CashFlow.Communication.csproj|c:\\users\\raoni\\source\\repos\\cashflow\\src\\cashflow.communication\\responses\\responseexpensesjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9821546-5C39-45B2-9FAF-DD34C7C41C4A}|src\\CashFlow.Communication\\CashFlow.Communication.csproj|solutionrelative:src\\cashflow.communication\\responses\\responseexpensesjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3A78DA6-85F3-457A-A443-762FE5D82302}|src\\CashFlow.Domain\\CashFlow.Domain.csproj|c:\\users\\raoni\\source\\repos\\cashflow\\src\\cashflow.domain\\repositories\\expenses\\iexpensereadonlyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3A78DA6-85F3-457A-A443-762FE5D82302}|src\\CashFlow.Domain\\CashFlow.Domain.csproj|solutionrelative:src\\cashflow.domain\\repositories\\expenses\\iexpensereadonlyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BE33DA6-911D-4EE0-B509-9291454225BD}|src\\CashFlow.Infraestructure\\CashFlow.Infraestructure.csproj|c:\\users\\raoni\\source\\repos\\cashflow\\src\\cashflow.infraestructure\\dataaccess\\repositories\\expensesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BE33DA6-911D-4EE0-B509-9291454225BD}|src\\CashFlow.Infraestructure\\CashFlow.Infraestructure.csproj|solutionrelative:src\\cashflow.infraestructure\\dataaccess\\repositories\\expensesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{118EB2A5-7AC0-40DA-BDFA-EABA40D70AB9}|src\\CashFlow.Application\\CashFlow.Application.csproj|c:\\users\\raoni\\source\\repos\\cashflow\\src\\cashflow.application\\usecases\\expenses\\getall\\getallexpensesusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{118EB2A5-7AC0-40DA-BDFA-EABA40D70AB9}|src\\CashFlow.Application\\CashFlow.Application.csproj|solutionrelative:src\\cashflow.application\\usecases\\expenses\\getall\\getallexpensesusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{118EB2A5-7AC0-40DA-BDFA-EABA40D70AB9}|src\\CashFlow.Application\\CashFlow.Application.csproj|c:\\users\\raoni\\source\\repos\\cashflow\\src\\cashflow.application\\usecases\\expenses\\getall\\igetallexpensesusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{118EB2A5-7AC0-40DA-BDFA-EABA40D70AB9}|src\\CashFlow.Application\\CashFlow.Application.csproj|solutionrelative:src\\cashflow.application\\usecases\\expenses\\getall\\igetallexpensesusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9821546-5C39-45B2-9FAF-DD34C7C41C4A}|src\\CashFlow.Communication\\CashFlow.Communication.csproj|c:\\users\\raoni\\source\\repos\\cashflow\\src\\cashflow.communication\\responses\\responseshortexpensejson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9821546-5C39-45B2-9FAF-DD34C7C41C4A}|src\\CashFlow.Communication\\CashFlow.Communication.csproj|solutionrelative:src\\cashflow.communication\\responses\\responseshortexpensejson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9821546-5C39-45B2-9FAF-DD34C7C41C4A}|src\\CashFlow.Communication\\CashFlow.Communication.csproj|c:\\users\\raoni\\source\\repos\\cashflow\\src\\cashflow.communication\\responses\\responseexpensejson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9821546-5C39-45B2-9FAF-DD34C7C41C4A}|src\\CashFlow.Communication\\CashFlow.Communication.csproj|solutionrelative:src\\cashflow.communication\\responses\\responseexpensejson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9821546-5C39-45B2-9FAF-DD34C7C41C4A}|src\\CashFlow.Communication\\CashFlow.Communication.csproj|c:\\users\\raoni\\source\\repos\\cashflow\\src\\cashflow.communication\\request\\requestexpensejson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9821546-5C39-45B2-9FAF-DD34C7C41C4A}|src\\CashFlow.Communication\\CashFlow.Communication.csproj|solutionrelative:src\\cashflow.communication\\request\\requestexpensejson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEB0A65B-9DA7-4F2E-A8D2-BFB535ACCAA2}|src\\CashFlow.Api\\CashFlow.Api.csproj|c:\\users\\raoni\\source\\repos\\cashflow\\src\\cashflow.api\\controllers\\expensescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEB0A65B-9DA7-4F2E-A8D2-BFB535ACCAA2}|src\\CashFlow.Api\\CashFlow.Api.csproj|solutionrelative:src\\cashflow.api\\controllers\\expensescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEB0A65B-9DA7-4F2E-A8D2-BFB535ACCAA2}|src\\CashFlow.Api\\CashFlow.Api.csproj|c:\\users\\raoni\\source\\repos\\cashflow\\src\\cashflow.api\\controllers\\reportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEB0A65B-9DA7-4F2E-A8D2-BFB535ACCAA2}|src\\CashFlow.Api\\CashFlow.Api.csproj|solutionrelative:src\\cashflow.api\\controllers\\reportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{118EB2A5-7AC0-40DA-BDFA-EABA40D70AB9}|src\\CashFlow.Application\\CashFlow.Application.csproj|c:\\users\\raoni\\source\\repos\\cashflow\\src\\cashflow.application\\automapper\\automapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{118EB2A5-7AC0-40DA-BDFA-EABA40D70AB9}|src\\CashFlow.Application\\CashFlow.Application.csproj|solutionrelative:src\\cashflow.application\\automapper\\automapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3A78DA6-85F3-457A-A443-762FE5D82302}|src\\CashFlow.Domain\\CashFlow.Domain.csproj|c:\\users\\raoni\\source\\repos\\cashflow\\src\\cashflow.domain\\cashflow.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F3A78DA6-85F3-457A-A443-762FE5D82302}|src\\CashFlow.Domain\\CashFlow.Domain.csproj|solutionrelative:src\\cashflow.domain\\cashflow.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{118EB2A5-7AC0-40DA-BDFA-EABA40D70AB9}|src\\CashFlow.Application\\CashFlow.Application.csproj|c:\\users\\raoni\\source\\repos\\cashflow\\src\\cashflow.application\\usecases\\expenses\\register\\registerexpenseusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{118EB2A5-7AC0-40DA-BDFA-EABA40D70AB9}|src\\CashFlow.Application\\CashFlow.Application.csproj|solutionrelative:src\\cashflow.application\\usecases\\expenses\\register\\registerexpenseusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3A78DA6-85F3-457A-A443-762FE5D82302}|src\\CashFlow.Domain\\CashFlow.Domain.csproj|c:\\users\\raoni\\source\\repos\\cashflow\\src\\cashflow.domain\\enums\\paymenttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3A78DA6-85F3-457A-A443-762FE5D82302}|src\\CashFlow.Domain\\CashFlow.Domain.csproj|solutionrelative:src\\cashflow.domain\\enums\\paymenttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BE33DA6-911D-4EE0-B509-9291454225BD}|src\\CashFlow.Infraestructure\\CashFlow.Infraestructure.csproj|c:\\users\\raoni\\source\\repos\\cashflow\\src\\cashflow.infraestructure\\dataaccess\\cashflowdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BE33DA6-911D-4EE0-B509-9291454225BD}|src\\CashFlow.Infraestructure\\CashFlow.Infraestructure.csproj|solutionrelative:src\\cashflow.infraestructure\\dataaccess\\cashflowdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BE33DA6-911D-4EE0-B509-9291454225BD}|src\\CashFlow.Infraestructure\\CashFlow.Infraestructure.csproj|c:\\users\\raoni\\source\\repos\\cashflow\\src\\cashflow.infraestructure\\dependencyinjectionextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BE33DA6-911D-4EE0-B509-9291454225BD}|src\\CashFlow.Infraestructure\\CashFlow.Infraestructure.csproj|solutionrelative:src\\cashflow.infraestructure\\dependencyinjectionextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9821546-5C39-45B2-9FAF-DD34C7C41C4A}|src\\CashFlow.Communication\\CashFlow.Communication.csproj|c:\\users\\raoni\\source\\repos\\cashflow\\src\\cashflow.communication\\request\\requestinformationreportjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9821546-5C39-45B2-9FAF-DD34C7C41C4A}|src\\CashFlow.Communication\\CashFlow.Communication.csproj|solutionrelative:src\\cashflow.communication\\request\\requestinformationreportjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3A78DA6-85F3-457A-A443-762FE5D82302}|src\\CashFlow.Domain\\CashFlow.Domain.csproj|c:\\users\\raoni\\source\\repos\\cashflow\\src\\cashflow.domain\\entities\\expense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3A78DA6-85F3-457A-A443-762FE5D82302}|src\\CashFlow.Domain\\CashFlow.Domain.csproj|solutionrelative:src\\cashflow.domain\\entities\\expense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{118EB2A5-7AC0-40DA-BDFA-EABA40D70AB9}|src\\CashFlow.Application\\CashFlow.Application.csproj|c:\\users\\raoni\\source\\repos\\cashflow\\src\\cashflow.application\\usecases\\expenses\\reports\\excel\\generateexpensereportexcelusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{118EB2A5-7AC0-40DA-BDFA-EABA40D70AB9}|src\\CashFlow.Application\\CashFlow.Application.csproj|solutionrelative:src\\cashflow.application\\usecases\\expenses\\reports\\excel\\generateexpensereportexcelusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{118EB2A5-7AC0-40DA-BDFA-EABA40D70AB9}|src\\CashFlow.Application\\CashFlow.Application.csproj|c:\\users\\raoni\\source\\repos\\cashflow\\src\\cashflow.application\\usecases\\expenses\\reports\\excel\\igenerateexpensereportexcelusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{118EB2A5-7AC0-40DA-BDFA-EABA40D70AB9}|src\\CashFlow.Application\\CashFlow.Application.csproj|solutionrelative:src\\cashflow.application\\usecases\\expenses\\reports\\excel\\igenerateexpensereportexcelusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{118EB2A5-7AC0-40DA-BDFA-EABA40D70AB9}|src\\CashFlow.Application\\CashFlow.Application.csproj|c:\\users\\raoni\\source\\repos\\cashflow\\src\\cashflow.application\\usecases\\expenses\\expensevalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{118EB2A5-7AC0-40DA-BDFA-EABA40D70AB9}|src\\CashFlow.Application\\CashFlow.Application.csproj|solutionrelative:src\\cashflow.application\\usecases\\expenses\\expensevalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEB0A65B-9DA7-4F2E-A8D2-BFB535ACCAA2}|src\\CashFlow.Api\\CashFlow.Api.csproj|c:\\users\\raoni\\source\\repos\\cashflow\\src\\cashflow.api\\middleware\\culturemiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEB0A65B-9DA7-4F2E-A8D2-BFB535ACCAA2}|src\\CashFlow.Api\\CashFlow.Api.csproj|solutionrelative:src\\cashflow.api\\middleware\\culturemiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9821546-5C39-45B2-9FAF-DD34C7C41C4A}|src\\CashFlow.Communication\\CashFlow.Communication.csproj|c:\\users\\raoni\\source\\repos\\cashflow\\src\\cashflow.communication\\responses\\responseregisteredexpensejson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9821546-5C39-45B2-9FAF-DD34C7C41C4A}|src\\CashFlow.Communication\\CashFlow.Communication.csproj|solutionrelative:src\\cashflow.communication\\responses\\responseregisteredexpensejson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9821546-5C39-45B2-9FAF-DD34C7C41C4A}|src\\CashFlow.Communication\\CashFlow.Communication.csproj|c:\\users\\raoni\\source\\repos\\cashflow\\src\\cashflow.communication\\responses\\responseerrorjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9821546-5C39-45B2-9FAF-DD34C7C41C4A}|src\\CashFlow.Communication\\CashFlow.Communication.csproj|solutionrelative:src\\cashflow.communication\\responses\\responseerrorjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{118EB2A5-7AC0-40DA-BDFA-EABA40D70AB9}|src\\CashFlow.Application\\CashFlow.Application.csproj|c:\\users\\raoni\\source\\repos\\cashflow\\src\\cashflow.application\\usecases\\expenses\\update\\updateexpenseusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{118EB2A5-7AC0-40DA-BDFA-EABA40D70AB9}|src\\CashFlow.Application\\CashFlow.Application.csproj|solutionrelative:src\\cashflow.application\\usecases\\expenses\\update\\updateexpenseusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3A78DA6-85F3-457A-A443-762FE5D82302}|src\\CashFlow.Domain\\CashFlow.Domain.csproj|C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\cashflow.domain\\reports\\resourcereportgenerationmessages.pt-br.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}",
+      "RelativeMoniker": "D:0:0:{F3A78DA6-85F3-457A-A443-762FE5D82302}|src\\CashFlow.Domain\\CashFlow.Domain.csproj|solutionrelative:src\\cashflow.domain\\reports\\resourcereportgenerationmessages.pt-br.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83E4E63E-6D40-4C5C-93A3-083EE1284C0B}|src\\CashFlow.Exception\\CashFlow.Exception.csproj|C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\cashflow.exception\\resourceerrormessages.pt-br.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}",
+      "RelativeMoniker": "D:0:0:{83E4E63E-6D40-4C5C-93A3-083EE1284C0B}|src\\CashFlow.Exception\\CashFlow.Exception.csproj|solutionrelative:src\\cashflow.exception\\resourceerrormessages.pt-br.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83E4E63E-6D40-4C5C-93A3-083EE1284C0B}|src\\CashFlow.Exception\\CashFlow.Exception.csproj|C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\cashflow.exception\\resourceerrormessages.fr-fr.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}",
+      "RelativeMoniker": "D:0:0:{83E4E63E-6D40-4C5C-93A3-083EE1284C0B}|src\\CashFlow.Exception\\CashFlow.Exception.csproj|solutionrelative:src\\cashflow.exception\\resourceerrormessages.fr-fr.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "UpdateExpenseUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Application\\UseCases\\Expenses\\Update\\UpdateExpenseUseCase.cs",
+              "RelativeDocumentMoniker": "src\\CashFlow.Application\\UseCases\\Expenses\\Update\\UpdateExpenseUseCase.cs",
+              "ToolTip": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Application\\UseCases\\Expenses\\Update\\UpdateExpenseUseCase.cs",
+              "RelativeToolTip": "src\\CashFlow.Application\\UseCases\\Expenses\\Update\\UpdateExpenseUseCase.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAA3wB0AAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T01:30:08.509Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GetByIdExpenseUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Application\\UseCases\\Expenses\\GetById\\GetByIdExpenseUseCase.cs",
+              "RelativeDocumentMoniker": "src\\CashFlow.Application\\UseCases\\Expenses\\GetById\\GetByIdExpenseUseCase.cs",
+              "ToolTip": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Application\\UseCases\\Expenses\\GetById\\GetByIdExpenseUseCase.cs",
+              "RelativeToolTip": "src\\CashFlow.Application\\UseCases\\Expenses\\GetById\\GetByIdExpenseUseCase.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T00:45:13.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IExpenseReadOnlyRepository.cs",
+              "DocumentMoniker": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Domain\\Repositories\\Expenses\\IExpenseReadOnlyRepository.cs",
+              "RelativeDocumentMoniker": "src\\CashFlow.Domain\\Repositories\\Expenses\\IExpenseReadOnlyRepository.cs",
+              "ToolTip": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Domain\\Repositories\\Expenses\\IExpenseReadOnlyRepository.cs",
+              "RelativeToolTip": "src\\CashFlow.Domain\\Repositories\\Expenses\\IExpenseReadOnlyRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T00:44:51.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IGetAllExpensesUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Application\\UseCases\\Expenses\\GetAll\\IGetAllExpensesUseCase.cs",
+              "RelativeDocumentMoniker": "src\\CashFlow.Application\\UseCases\\Expenses\\GetAll\\IGetAllExpensesUseCase.cs",
+              "ToolTip": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Application\\UseCases\\Expenses\\GetAll\\IGetAllExpensesUseCase.cs",
+              "RelativeToolTip": "src\\CashFlow.Application\\UseCases\\Expenses\\GetAll\\IGetAllExpensesUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T00:22:10.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GetAllExpensesUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Application\\UseCases\\Expenses\\GetAll\\GetAllExpensesUseCase.cs",
+              "RelativeDocumentMoniker": "src\\CashFlow.Application\\UseCases\\Expenses\\GetAll\\GetAllExpensesUseCase.cs",
+              "ToolTip": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Application\\UseCases\\Expenses\\GetAll\\GetAllExpensesUseCase.cs",
+              "RelativeToolTip": "src\\CashFlow.Application\\UseCases\\Expenses\\GetAll\\GetAllExpensesUseCase.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T00:21:42.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ResponseExpenseJson.cs",
+              "DocumentMoniker": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Communication\\Responses\\ResponseExpenseJson.cs",
+              "RelativeDocumentMoniker": "src\\CashFlow.Communication\\Responses\\ResponseExpenseJson.cs",
+              "ToolTip": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Communication\\Responses\\ResponseExpenseJson.cs",
+              "RelativeToolTip": "src\\CashFlow.Communication\\Responses\\ResponseExpenseJson.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T20:44:13.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AutoMapping.cs",
+              "DocumentMoniker": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Application\\AutoMapper\\AutoMapping.cs",
+              "RelativeDocumentMoniker": "src\\CashFlow.Application\\AutoMapper\\AutoMapping.cs",
+              "ToolTip": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Application\\AutoMapper\\AutoMapping.cs",
+              "RelativeToolTip": "src\\CashFlow.Application\\AutoMapper\\AutoMapping.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T01:14:14.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RegisterExpenseUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Application\\UseCases\\Expenses\\Register\\RegisterExpenseUseCase.cs",
+              "RelativeDocumentMoniker": "src\\CashFlow.Application\\UseCases\\Expenses\\Register\\RegisterExpenseUseCase.cs",
+              "ToolTip": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Application\\UseCases\\Expenses\\Register\\RegisterExpenseUseCase.cs",
+              "RelativeToolTip": "src\\CashFlow.Application\\UseCases\\Expenses\\Register\\RegisterExpenseUseCase.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T01:13:15.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ExpensesRepository.cs",
+              "DocumentMoniker": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Infraestructure\\DataAccess\\Repositories\\ExpensesRepository.cs",
+              "RelativeDocumentMoniker": "src\\CashFlow.Infraestructure\\DataAccess\\Repositories\\ExpensesRepository.cs",
+              "ToolTip": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Infraestructure\\DataAccess\\Repositories\\ExpensesRepository.cs",
+              "RelativeToolTip": "src\\CashFlow.Infraestructure\\DataAccess\\Repositories\\ExpensesRepository.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T00:40:22.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DependencyInjectionExtension.cs",
+              "DocumentMoniker": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Infraestructure\\DependencyInjectionExtension.cs",
+              "RelativeDocumentMoniker": "src\\CashFlow.Infraestructure\\DependencyInjectionExtension.cs",
+              "ToolTip": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Infraestructure\\DependencyInjectionExtension.cs",
+              "RelativeToolTip": "src\\CashFlow.Infraestructure\\DependencyInjectionExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T00:40:06.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CashFlowDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Infraestructure\\DataAccess\\CashFlowDbContext.cs",
+              "RelativeDocumentMoniker": "src\\CashFlow.Infraestructure\\DataAccess\\CashFlowDbContext.cs",
+              "ToolTip": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Infraestructure\\DataAccess\\CashFlowDbContext.cs",
+              "RelativeToolTip": "src\\CashFlow.Infraestructure\\DataAccess\\CashFlowDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T00:39:49.805Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RequestInformationReportJson.cs",
+              "DocumentMoniker": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Communication\\Request\\RequestInformationReportJson.cs",
+              "RelativeDocumentMoniker": "src\\CashFlow.Communication\\Request\\RequestInformationReportJson.cs",
+              "ToolTip": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Communication\\Request\\RequestInformationReportJson.cs",
+              "RelativeToolTip": "src\\CashFlow.Communication\\Request\\RequestInformationReportJson.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T15:29:00.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RequestExpenseJson.cs",
+              "DocumentMoniker": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Communication\\Request\\RequestExpenseJson.cs",
+              "RelativeDocumentMoniker": "src\\CashFlow.Communication\\Request\\RequestExpenseJson.cs",
+              "ToolTip": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Communication\\Request\\RequestExpenseJson.cs",
+              "RelativeToolTip": "src\\CashFlow.Communication\\Request\\RequestExpenseJson.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T14:54:23.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Expense.cs",
+              "DocumentMoniker": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Domain\\Entities\\Expense.cs",
+              "RelativeDocumentMoniker": "src\\CashFlow.Domain\\Entities\\Expense.cs",
+              "ToolTip": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Domain\\Entities\\Expense.cs",
+              "RelativeToolTip": "src\\CashFlow.Domain\\Entities\\Expense.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T14:54:16.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ExpensesController.cs",
+              "DocumentMoniker": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Api\\Controllers\\ExpensesController.cs",
+              "RelativeDocumentMoniker": "src\\CashFlow.Api\\Controllers\\ExpensesController.cs",
+              "ToolTip": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Api\\Controllers\\ExpensesController.cs",
+              "RelativeToolTip": "src\\CashFlow.Api\\Controllers\\ExpensesController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwB0AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T02:48:22.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PaymentType.cs",
+              "DocumentMoniker": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Domain\\Enums\\PaymentType.cs",
+              "RelativeDocumentMoniker": "src\\CashFlow.Domain\\Enums\\PaymentType.cs",
+              "ToolTip": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Domain\\Enums\\PaymentType.cs",
+              "RelativeToolTip": "src\\CashFlow.Domain\\Enums\\PaymentType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T01:39:37.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ExpenseValidator.cs",
+              "DocumentMoniker": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Application\\UseCases\\Expenses\\ExpenseValidator.cs",
+              "RelativeDocumentMoniker": "src\\CashFlow.Application\\UseCases\\Expenses\\ExpenseValidator.cs",
+              "ToolTip": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Application\\UseCases\\Expenses\\ExpenseValidator.cs",
+              "RelativeToolTip": "src\\CashFlow.Application\\UseCases\\Expenses\\ExpenseValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T01:38:21.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CultureMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Api\\Middleware\\CultureMiddleware.cs",
+              "RelativeDocumentMoniker": "src\\CashFlow.Api\\Middleware\\CultureMiddleware.cs",
+              "ToolTip": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Api\\Middleware\\CultureMiddleware.cs",
+              "RelativeToolTip": "src\\CashFlow.Api\\Middleware\\CultureMiddleware.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T01:37:55.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ResponseShortExpenseJson.cs",
+              "DocumentMoniker": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Communication\\Responses\\ResponseShortExpenseJson.cs",
+              "RelativeDocumentMoniker": "src\\CashFlow.Communication\\Responses\\ResponseShortExpenseJson.cs",
+              "ToolTip": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Communication\\Responses\\ResponseShortExpenseJson.cs",
+              "RelativeToolTip": "src\\CashFlow.Communication\\Responses\\ResponseShortExpenseJson.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T01:33:25.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ResponseRegisteredExpenseJson.cs",
+              "DocumentMoniker": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Communication\\Responses\\ResponseRegisteredExpenseJson.cs",
+              "RelativeDocumentMoniker": "src\\CashFlow.Communication\\Responses\\ResponseRegisteredExpenseJson.cs",
+              "ToolTip": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Communication\\Responses\\ResponseRegisteredExpenseJson.cs",
+              "RelativeToolTip": "src\\CashFlow.Communication\\Responses\\ResponseRegisteredExpenseJson.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T01:33:24.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ResponseExpensesJson.cs",
+              "DocumentMoniker": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Communication\\Responses\\ResponseExpensesJson.cs",
+              "RelativeDocumentMoniker": "src\\CashFlow.Communication\\Responses\\ResponseExpensesJson.cs",
+              "ToolTip": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Communication\\Responses\\ResponseExpensesJson.cs",
+              "RelativeToolTip": "src\\CashFlow.Communication\\Responses\\ResponseExpensesJson.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T01:33:22.125Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ResponseErrorJson.cs",
+              "DocumentMoniker": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Communication\\Responses\\ResponseErrorJson.cs",
+              "RelativeDocumentMoniker": "src\\CashFlow.Communication\\Responses\\ResponseErrorJson.cs",
+              "ToolTip": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Communication\\Responses\\ResponseErrorJson.cs",
+              "RelativeToolTip": "src\\CashFlow.Communication\\Responses\\ResponseErrorJson.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T01:33:19.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ResourceReportGenerationMessages.pt-BR.resx",
+              "DocumentMoniker": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Domain\\Reports\\ResourceReportGenerationMessages.pt-BR.resx",
+              "RelativeDocumentMoniker": "src\\CashFlow.Domain\\Reports\\ResourceReportGenerationMessages.pt-BR.resx",
+              "ToolTip": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Domain\\Reports\\ResourceReportGenerationMessages.pt-BR.resx",
+              "RelativeToolTip": "src\\CashFlow.Domain\\Reports\\ResourceReportGenerationMessages.pt-BR.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-10-24T02:16:21.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ResourceErrorMessages.pt-BR.resx",
+              "DocumentMoniker": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Exception\\ResourceErrorMessages.pt-BR.resx",
+              "RelativeDocumentMoniker": "src\\CashFlow.Exception\\ResourceErrorMessages.pt-BR.resx",
+              "ToolTip": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Exception\\ResourceErrorMessages.pt-BR.resx",
+              "RelativeToolTip": "src\\CashFlow.Exception\\ResourceErrorMessages.pt-BR.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-10-24T02:05:58.546Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ResourceErrorMessages.fr-FR.resx",
+              "DocumentMoniker": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Exception\\ResourceErrorMessages.fr-FR.resx",
+              "RelativeDocumentMoniker": "src\\CashFlow.Exception\\ResourceErrorMessages.fr-FR.resx",
+              "ToolTip": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Exception\\ResourceErrorMessages.fr-FR.resx",
+              "RelativeToolTip": "src\\CashFlow.Exception\\ResourceErrorMessages.fr-FR.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-10-24T02:05:54.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CashFlow.Domain.csproj",
+              "DocumentMoniker": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Domain\\CashFlow.Domain.csproj",
+              "RelativeDocumentMoniker": "src\\CashFlow.Domain\\CashFlow.Domain.csproj",
+              "ToolTip": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Domain\\CashFlow.Domain.csproj",
+              "RelativeToolTip": "src\\CashFlow.Domain\\CashFlow.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-24T01:58:26.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ReportController.cs",
+              "DocumentMoniker": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Api\\Controllers\\ReportController.cs",
+              "RelativeDocumentMoniker": "src\\CashFlow.Api\\Controllers\\ReportController.cs",
+              "ToolTip": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Api\\Controllers\\ReportController.cs",
+              "RelativeToolTip": "src\\CashFlow.Api\\Controllers\\ReportController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T01:36:40.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IGenerateExpenseReportExcelUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Application\\UseCases\\Expenses\\Reports\\Excel\\IGenerateExpenseReportExcelUseCase.cs",
+              "RelativeDocumentMoniker": "src\\CashFlow.Application\\UseCases\\Expenses\\Reports\\Excel\\IGenerateExpenseReportExcelUseCase.cs",
+              "ToolTip": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Application\\UseCases\\Expenses\\Reports\\Excel\\IGenerateExpenseReportExcelUseCase.cs",
+              "RelativeToolTip": "src\\CashFlow.Application\\UseCases\\Expenses\\Reports\\Excel\\IGenerateExpenseReportExcelUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T01:22:51.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "GenerateExpenseReportExcelUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Application\\UseCases\\Expenses\\Reports\\Excel\\GenerateExpenseReportExcelUseCase.cs",
+              "RelativeDocumentMoniker": "src\\CashFlow.Application\\UseCases\\Expenses\\Reports\\Excel\\GenerateExpenseReportExcelUseCase.cs",
+              "ToolTip": "C:\\Users\\raoni\\source\\repos\\CashFlow\\src\\CashFlow.Application\\UseCases\\Expenses\\Reports\\Excel\\GenerateExpenseReportExcelUseCase.cs",
+              "RelativeToolTip": "src\\CashFlow.Application\\UseCases\\Expenses\\Reports\\Excel\\GenerateExpenseReportExcelUseCase.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAiwBcAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T01:21:40.012Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
